@@ -1,10 +1,10 @@
 # Exact versions: updating a library is always a choice, to be tried with ./test.sh
 # requirements.txt is made from this file, with the command written in it: it also has the libraries needed by these
-fastapi==0.168.5
+fastapi==0.170.6
 starlette==1.11.2
 pydantic==2.14.4
 uvicorn[standard]==0.58.0
 httpx==0.29.0
 cryptography==51.0.1
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 tzdata==2026.6
